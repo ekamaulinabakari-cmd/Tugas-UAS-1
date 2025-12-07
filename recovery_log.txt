@@ -1,0 +1,254 @@
+
+-------------------------------------------------------------------------------
+   ROBOCOPY     ::     Robust File Copy for Windows                              
+-------------------------------------------------------------------------------
+
+  Started : 06 December 2025 16:09:29
+   Source : C:\simulasiDrive_D\
+     Dest : C:\SimulasiDrive_C\
+
+    Files : *.*
+	    
+  Options : *.* /V /TEE /S /E /DCOPY:DA /COPY:DAT /Z /R:1000000 /W:30 
+
+------------------------------------------------------------------------------
+
+	                   0	C:\simulasiDrive_D\
+	*EXTRA Dir        -1	C:\SimulasiDrive_C\Advanced_Backup\
+	*EXTRA Dir        -1	C:\SimulasiDrive_C\DataRecovery_20251206_ 807\
+	  New Dir          2	C:\simulasiDrive_D\Folder_1\
+	    New File  		      26	config_1.ini100%  
+	    New File  		      68	database_1.db100%  
+	  New Dir          6	C:\simulasiDrive_D\Folder_1\SubFolder_A\
+	    New File  		      12	aplikasi_1_A.bat100%  
+	    New File  		     128	catatan_1_A.txt100%  
+	    New File  		      23	data_1_A.csv100%  
+	    New File  		      25	dokumen_1_A.pdf100%  
+	    New File  		     100	laporan_1_A.docx100%  
+	    New File  		     100	log_simulasi_1_A.log100%  
+	  New Dir          6	C:\simulasiDrive_D\Folder_1\SubFolder_B\
+	    New File  		      12	aplikasi_1_B.bat100%  
+	    New File  		     128	catatan_1_B.txt100%  
+	    New File  		      23	data_1_B.csv100%  
+	    New File  		      25	dokumen_1_B.pdf100%  
+	    New File  		     100	laporan_1_B.docx100%  
+	    New File  		     100	log_simulasi_1_B.log100%  
+	  New Dir          6	C:\simulasiDrive_D\Folder_1\SubFolder_C\
+	    New File  		      12	aplikasi_1_C.bat100%  
+	    New File  		     128	catatan_1_C.txt100%  
+	    New File  		      23	data_1_C.csv100%  
+	    New File  		      25	dokumen_1_C.pdf100%  
+	    New File  		     100	laporan_1_C.docx100%  
+	    New File  		     100	log_simulasi_1_C.log100%  
+	  New Dir          0	C:\simulasiDrive_D\Folder_10\
+	  New Dir          6	C:\simulasiDrive_D\Folder_10\SubFolder_A\
+	    New File  		      12	aplikasi_10_A.bat100%  
+	    New File  		     128	catatan_10_A.txt100%  
+	    New File  		      23	data_10_A.csv100%  
+	    New File  		      26	dokumen_10_A.pdf100%  
+	    New File  		     100	laporan_10_A.docx100%  
+	    New File  		     100	log_simulasi_10_A.log100%  
+	  New Dir          6	C:\simulasiDrive_D\Folder_10\SubFolder_B\
+	    New File  		      12	aplikasi_10_B.bat100%  
+	    New File  		     128	catatan_10_B.txt100%  
+	    New File  		      23	data_10_B.csv100%  
+	    New File  		      26	dokumen_10_B.pdf100%  
+	    New File  		     100	laporan_10_B.docx100%  
+	    New File  		     100	log_simulasi_10_B.log100%  
+	  New Dir          6	C:\simulasiDrive_D\Folder_10\SubFolder_C\
+	    New File  		      12	aplikasi_10_C.bat100%  
+	    New File  		     128	catatan_10_C.txt100%  
+	    New File  		      23	data_10_C.csv100%  
+	    New File  		      26	dokumen_10_C.pdf100%  
+	    New File  		     100	laporan_10_C.docx100%  
+	    New File  		     100	log_simulasi_10_C.log100%  
+	  New Dir          0	C:\simulasiDrive_D\Folder_2\
+	  New Dir          6	C:\simulasiDrive_D\Folder_2\SubFolder_A\
+	    New File  		      12	aplikasi_2_A.bat100%  
+	    New File  		     128	catatan_2_A.txt100%  
+	    New File  		      23	data_2_A.csv100%  
+	    New File  		      25	dokumen_2_A.pdf100%  
+	    New File  		     100	laporan_2_A.docx100%  
+	    New File  		     100	log_simulasi_2_A.log100%  
+	  New Dir          6	C:\simulasiDrive_D\Folder_2\SubFolder_B\
+	    New File  		      12	aplikasi_2_B.bat100%  
+	    New File  		     128	catatan_2_B.txt100%  
+	    New File  		      23	data_2_B.csv100%  
+	    New File  		      25	dokumen_2_B.pdf100%  
+	    New File  		     100	laporan_2_B.docx100%  
+	    New File  		     100	log_simulasi_2_B.log100%  
+	  New Dir          6	C:\simulasiDrive_D\Folder_2\SubFolder_C\
+	    New File  		      12	aplikasi_2_C.bat100%  
+	    New File  		     128	catatan_2_C.txt100%  
+	    New File  		      23	data_2_C.csv100%  
+	    New File  		      25	dokumen_2_C.pdf100%  
+	    New File  		     100	laporan_2_C.docx100%  
+	    New File  		     100	log_simulasi_2_C.log100%  
+	  New Dir          0	C:\simulasiDrive_D\Folder_3\
+	  New Dir          6	C:\simulasiDrive_D\Folder_3\SubFolder_A\
+	    New File  		      12	aplikasi_3_A.bat100%  
+	    New File  		     128	catatan_3_A.txt100%  
+	    New File  		      23	data_3_A.csv100%  
+	    New File  		      25	dokumen_3_A.pdf100%  
+	    New File  		     100	laporan_3_A.docx100%  
+	    New File  		     100	log_simulasi_3_A.log100%  
+	  New Dir          6	C:\simulasiDrive_D\Folder_3\SubFolder_B\
+	    New File  		      12	aplikasi_3_B.bat100%  
+	    New File  		     128	catatan_3_B.txt100%  
+	    New File  		      23	data_3_B.csv100%  
+	    New File  		      25	dokumen_3_B.pdf100%  
+	    New File  		     100	laporan_3_B.docx100%  
+	    New File  		     100	log_simulasi_3_B.log100%  
+	  New Dir          6	C:\simulasiDrive_D\Folder_3\SubFolder_C\
+	    New File  		      12	aplikasi_3_C.bat100%  
+	    New File  		     128	catatan_3_C.txt100%  
+	    New File  		      23	data_3_C.csv100%  
+	    New File  		      25	dokumen_3_C.pdf100%  
+	    New File  		     100	laporan_3_C.docx100%  
+	    New File  		     100	log_simulasi_3_C.log100%  
+	  New Dir          0	C:\simulasiDrive_D\Folder_4\
+	  New Dir          6	C:\simulasiDrive_D\Folder_4\SubFolder_A\
+	    New File  		      12	aplikasi_4_A.bat100%  
+	    New File  		     128	catatan_4_A.txt100%  
+	    New File  		      23	data_4_A.csv100%  
+	    New File  		      25	dokumen_4_A.pdf100%  
+	    New File  		     100	laporan_4_A.docx100%  
+	    New File  		     100	log_simulasi_4_A.log100%  
+	  New Dir          6	C:\simulasiDrive_D\Folder_4\SubFolder_B\
+	    New File  		      12	aplikasi_4_B.bat100%  
+	    New File  		     128	catatan_4_B.txt100%  
+	    New File  		      23	data_4_B.csv100%  
+	    New File  		      25	dokumen_4_B.pdf100%  
+	    New File  		     100	laporan_4_B.docx100%  
+	    New File  		     100	log_simulasi_4_B.log100%  
+	  New Dir          6	C:\simulasiDrive_D\Folder_4\SubFolder_C\
+	    New File  		      12	aplikasi_4_C.bat100%  
+	    New File  		     128	catatan_4_C.txt100%  
+	    New File  		      23	data_4_C.csv100%  
+	    New File  		      25	dokumen_4_C.pdf100%  
+	    New File  		     100	laporan_4_C.docx100%  
+	    New File  		     100	log_simulasi_4_C.log100%  
+	  New Dir          0	C:\simulasiDrive_D\Folder_5\
+	  New Dir          6	C:\simulasiDrive_D\Folder_5\SubFolder_A\
+	    New File  		      12	aplikasi_5_A.bat100%  
+	    New File  		     128	catatan_5_A.txt100%  
+	    New File  		      23	data_5_A.csv100%  
+	    New File  		      25	dokumen_5_A.pdf100%  
+	    New File  		     100	laporan_5_A.docx100%  
+	    New File  		     100	log_simulasi_5_A.log100%  
+	  New Dir          6	C:\simulasiDrive_D\Folder_5\SubFolder_B\
+	    New File  		      12	aplikasi_5_B.bat100%  
+	    New File  		     128	catatan_5_B.txt100%  
+	    New File  		      23	data_5_B.csv100%  
+	    New File  		      25	dokumen_5_B.pdf100%  
+	    New File  		     100	laporan_5_B.docx100%  
+	    New File  		     100	log_simulasi_5_B.log100%  
+	  New Dir          6	C:\simulasiDrive_D\Folder_5\SubFolder_C\
+	    New File  		      12	aplikasi_5_C.bat100%  
+	    New File  		     128	catatan_5_C.txt100%  
+	    New File  		      23	data_5_C.csv100%  
+	    New File  		      25	dokumen_5_C.pdf100%  
+	    New File  		     100	laporan_5_C.docx100%  
+	    New File  		     100	log_simulasi_5_C.log100%  
+	  New Dir          0	C:\simulasiDrive_D\Folder_6\
+	  New Dir          6	C:\simulasiDrive_D\Folder_6\SubFolder_A\
+	    New File  		      12	aplikasi_6_A.bat100%  
+	    New File  		     128	catatan_6_A.txt100%  
+	    New File  		      23	data_6_A.csv100%  
+	    New File  		      25	dokumen_6_A.pdf100%  
+	    New File  		     100	laporan_6_A.docx100%  
+	    New File  		     100	log_simulasi_6_A.log100%  
+	  New Dir          6	C:\simulasiDrive_D\Folder_6\SubFolder_B\
+	    New File  		      12	aplikasi_6_B.bat100%  
+	    New File  		     128	catatan_6_B.txt100%  
+	    New File  		      23	data_6_B.csv100%  
+	    New File  		      25	dokumen_6_B.pdf100%  
+	    New File  		     100	laporan_6_B.docx100%  
+	    New File  		     100	log_simulasi_6_B.log100%  
+	  New Dir          6	C:\simulasiDrive_D\Folder_6\SubFolder_C\
+	    New File  		      12	aplikasi_6_C.bat100%  
+	    New File  		     128	catatan_6_C.txt100%  
+	    New File  		      23	data_6_C.csv100%  
+	    New File  		      25	dokumen_6_C.pdf100%  
+	    New File  		     100	laporan_6_C.docx100%  
+	    New File  		     100	log_simulasi_6_C.log100%  
+	  New Dir          0	C:\simulasiDrive_D\Folder_7\
+	  New Dir          6	C:\simulasiDrive_D\Folder_7\SubFolder_A\
+	    New File  		      12	aplikasi_7_A.bat100%  
+	    New File  		     128	catatan_7_A.txt100%  
+	    New File  		      23	data_7_A.csv100%  
+	    New File  		      25	dokumen_7_A.pdf100%  
+	    New File  		     100	laporan_7_A.docx100%  
+	    New File  		     100	log_simulasi_7_A.log100%  
+	  New Dir          6	C:\simulasiDrive_D\Folder_7\SubFolder_B\
+	    New File  		      12	aplikasi_7_B.bat100%  
+	    New File  		     128	catatan_7_B.txt100%  
+	    New File  		      23	data_7_B.csv100%  
+	    New File  		      25	dokumen_7_B.pdf100%  
+	    New File  		     100	laporan_7_B.docx100%  
+	    New File  		     100	log_simulasi_7_B.log100%  
+	  New Dir          6	C:\simulasiDrive_D\Folder_7\SubFolder_C\
+	    New File  		      12	aplikasi_7_C.bat100%  
+	    New File  		     128	catatan_7_C.txt100%  
+	    New File  		      23	data_7_C.csv100%  
+	    New File  		      25	dokumen_7_C.pdf100%  
+	    New File  		     100	laporan_7_C.docx100%  
+	    New File  		     100	log_simulasi_7_C.log100%  
+	  New Dir          0	C:\simulasiDrive_D\Folder_8\
+	  New Dir          6	C:\simulasiDrive_D\Folder_8\SubFolder_A\
+	    New File  		      12	aplikasi_8_A.bat100%  
+	    New File  		     128	catatan_8_A.txt100%  
+	    New File  		      23	data_8_A.csv100%  
+	    New File  		      25	dokumen_8_A.pdf100%  
+	    New File  		     100	laporan_8_A.docx100%  
+	    New File  		     100	log_simulasi_8_A.log100%  
+	  New Dir          6	C:\simulasiDrive_D\Folder_8\SubFolder_B\
+	    New File  		      12	aplikasi_8_B.bat100%  
+	    New File  		     128	catatan_8_B.txt100%  
+	    New File  		      23	data_8_B.csv100%  
+	    New File  		      25	dokumen_8_B.pdf100%  
+	    New File  		     100	laporan_8_B.docx100%  
+	    New File  		     100	log_simulasi_8_B.log100%  
+	  New Dir          6	C:\simulasiDrive_D\Folder_8\SubFolder_C\
+	    New File  		      12	aplikasi_8_C.bat100%  
+	    New File  		     128	catatan_8_C.txt100%  
+	    New File  		      23	data_8_C.csv100%  
+	    New File  		      25	dokumen_8_C.pdf100%  
+	    New File  		     100	laporan_8_C.docx100%  
+	    New File  		     100	log_simulasi_8_C.log100%  
+	  New Dir          0	C:\simulasiDrive_D\Folder_9\
+	  New Dir          6	C:\simulasiDrive_D\Folder_9\SubFolder_A\
+	    New File  		      12	aplikasi_9_A.bat100%  
+	    New File  		     128	catatan_9_A.txt100%  
+	    New File  		      23	data_9_A.csv100%  
+	    New File  		      25	dokumen_9_A.pdf100%  
+	    New File  		     100	laporan_9_A.docx100%  
+	    New File  		     100	log_simulasi_9_A.log100%  
+	  New Dir          6	C:\simulasiDrive_D\Folder_9\SubFolder_B\
+	    New File  		      12	aplikasi_9_B.bat100%  
+	    New File  		     128	catatan_9_B.txt100%  
+	    New File  		      23	data_9_B.csv100%  
+	    New File  		      25	dokumen_9_B.pdf100%  
+	    New File  		     100	laporan_9_B.docx100%  
+	    New File  		     100	log_simulasi_9_B.log100%  
+	  New Dir          6	C:\simulasiDrive_D\Folder_9\SubFolder_C\
+	    New File  		      12	aplikasi_9_C.bat100%  
+	    New File  		     128	catatan_9_C.txt100%  
+	    New File  		      23	data_9_C.csv100%  
+	    New File  		      25	dokumen_9_C.pdf100%  
+	    New File  		     100	laporan_9_C.docx100%  
+	    New File  		     100	log_simulasi_9_C.log100%  
+
+------------------------------------------------------------------------------
+
+               Total    Copied   Skipped  Mismatch    FAILED    Extras
+    Dirs :        41        40         1         0         0         2
+   Files :       182       182         0         0         0         0
+   Bytes :    11.4 k    11.4 k         0         0         0         0
+   Times :   0:00:04   0:00:02                       0:00:00   0:00:02
+
+
+   Speed :               4.884 Bytes/sec.
+   Speed :               0,279 MegaBytes/min.
+   Ended : 06 December 2025 16:09:34
+
